@@ -1,0 +1,4 @@
+programme,model,outcome,n,r_squared,adj_r_squared,rmse,note
+Recovery Grant,domain_linear,allocation_per_deprived_resident,158,0.24298577380526445,0.2023407146807149,31.397687470432647,NA
+Recovery Grant,pca_enhanced,allocation_per_deprived_resident,158,0.19601141648758422,0.15849194925700483,32.35717387371163,NA
+Recovery Grant,imd_baseline,allocation_per_deprived_resident,158,0.1742558657854919,0.15266778384524338,32.79203662316216,NA

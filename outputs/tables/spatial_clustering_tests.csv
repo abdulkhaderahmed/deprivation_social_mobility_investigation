@@ -1,0 +1,3 @@
+test,moran_i,expectation,variance,statistic,p_value
+Moran's I: compound score,0.54629,-2.9626e-5,8.7177e-6,185.03,0
+Moran's I: hotspot indicator,0.36537,-2.9626e-5,8.7176e-6,123.76,0

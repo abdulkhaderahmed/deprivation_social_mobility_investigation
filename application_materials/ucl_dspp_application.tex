@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=0.72in]{geometry}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+
+\begin{document}
+
+\begin{center}
+{\Large \textbf{MSc Data Science and Public Policy (Economics)}}\\
+{\normalsize University College London}
+\end{center}
+
+% Statement prose count: 2,961 characters.
+
+My family made me believe in social mobility, but it also made me suspicious of clean stories about it. All seven of us entered university and technical fields, yet that outcome depended on what data rarely records: my father working multiple jobs, his refusal to let dyslexia and educational judgement define his children, older siblings setting standards, and Mr Munnings, an elderly English and maths tutor whose Oxford education quietly entered our household. That experience left me with a question I now think of as statistical as much as personal: how do we measure opportunity when so much of it arrives as hidden scaffolding?
+
+I have started approaching that question through data. Using the English Indices of Deprivation 2025, I treated the overlap between income deprivation and health deprivation as a measurement problem rather than a simple ranking exercise. In R, I cleaned the LSOA-level file with tidyverse, constructed min-max normalised domain measures, defined compound hotspots as areas in the worst national quintile for both income and health, and tested spatial clustering with Moran's I. I identified 4,670 such areas; 1,618 did not sit within the single most deprived IMD decile. This did not make the official index wrong; it showed that additive measures can make interactions harder to see unless domains are tested jointly and spatially. A different operational definition does not merely change a table; it can change which places a policymaker inspects first.
+
+My tax work has given me the same discomfort in a different form. Employee Ownership Trusts appear to be one of the rare places where tax policy encourages wider ownership. Yet before asking whether EOTs redistribute wealth, I had to ask a more basic question: what would count as evidence that they do? In FAME and Companies House data, even identifying the relevant firm is less straightforward than I expected. The trustee vehicle may be visible while the trading company, employment, debt and profitability sit elsewhere. That first step made the policy question sharper: when the state uses tax relief to widen ownership, how do we know who actually benefits?
+
+This is why UCL's MSc in Data Science and Public Policy is the next step I need. Statistical Programming for Social Data Science would help me handle administrative and firm-level data properly. Statistical Learning for Public Policy would help me move beyond hand-built classifications toward PCA, clustering, penalised regression and tree-based methods, while keeping the aim in view: credible public reasoning, not prediction for its own sake. Econometrics and Machine Learning in Economics would then let me ask whether observed patterns are merely descriptive or support defensible inference about selection and treatment effects. I want training that treats data as institutional evidence, not just information: the bridge between economics, computation and political judgement that UCL offers.
+
+\clearpage
+
+\section*{Selected Evidence From IoD 2025 Analysis}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\linewidth]{outputs/figures/04_interactive_map_snapshot.png}
+\caption{Snapshot from the interactive map of income-health compound hotspots.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{subfigure}{0.48\linewidth}
+\includegraphics[width=\linewidth]{outputs/figures/01_hotspots_by_imd_decile.png}
+\caption{Compound hotspots across official IMD deciles.}
+\end{subfigure}
+\hfill
+\begin{subfigure}{0.48\linewidth}
+\includegraphics[width=\linewidth]{outputs/figures/02_income_health_interaction.png}
+\caption{Income-health interaction after min-max normalisation.}
+\end{subfigure}
+
+\vspace{0.8em}
+
+\begin{subfigure}{0.7\linewidth}
+\centering
+\includegraphics[width=\linewidth]{outputs/figures/03_top_local_authorities.png}
+\caption{Local authorities with the most compound hotspots.}
+\end{subfigure}
+\caption{Exploratory outputs generated in R from the English Indices of Deprivation 2025.}
+\end{figure}
+
+\end{document}

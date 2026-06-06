@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Recovery Grant Fairness Audit</title>
+<style>
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; color: #17202a; background: #f6f7f8; }
+header { background: #102a43; color: white; padding: 28px 36px; }
+h1 { margin: 0 0 8px; font-size: 30px; }
+p { max-width: 900px; line-height: 1.5; }
+main { padding: 28px 36px 48px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 26px; }
+.card { background: white; border: 1px solid #d8dee4; border-radius: 8px; padding: 16px; }
+.card span { display: block; color: #52616f; font-size: 13px; margin-bottom: 7px; }
+.card strong { font-size: 24px; }
+section { background: white; border: 1px solid #d8dee4; border-radius: 8px; padding: 18px; margin: 18px 0; overflow-x: auto; }
+h2 { margin: 0 0 12px; font-size: 20px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border-bottom: 1px solid #e5e7eb; text-align: left; padding: 9px 8px; }
+th { color: #344054; font-weight: 700; }
+.note { color: #52616f; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Recovery Grant Fairness Audit</h1>
+<p>This dashboard compares Recovery Grant allocation per resident with allocation per deprived resident and per deprived LSOA. It is diagnostic: it tests allocation consistency under alternative definitions of need, rather than claiming causality.</p>
+</header>
+<main>
+<div class='cards'><article class='card'><span>Total allocation</span><strong>&pound;600,000,003</strong></article>
+<article class='card'><span>Funded authorities</span><strong>160</strong></article>
+<article class='card'><span>Median per resident</span><strong>&pound;4.33</strong></article>
+<article class='card'><span>Median per deprived resident</span><strong>&pound;37.82</strong></article>
+<article class='card'><span>Median per deprived LSOA</span><strong>&pound;63,149</strong></article></div>
+<section>
+<h2>Highest Allocation Per Deprived Resident</h2>
+<table><thead><tr><th>Authority</th><th>Per resident</th><th>Per deprived resident</th><th>IMD mean</th></tr></thead><tbody><tr><td>Crawley</td><td>&pound;3.14</td><td>&pound;236.09</td><td>20.8</td></tr>
+<tr><td>Slough</td><td>&pound;16.12</td><td>&pound;161.37</td><td>23.0</td></tr>
+<tr><td>Waltham Forest</td><td>&pound;17.48</td><td>&pound;131.40</td><td>23.5</td></tr>
+<tr><td>Southampton</td><td>&pound;28.79</td><td>&pound;116.95</td><td>25.6</td></tr>
+<tr><td>Stevenage</td><td>&pound;3.17</td><td>&pound;111.61</td><td>18.9</td></tr>
+<tr><td>Barking and Dagenham</td><td>&pound;30.17</td><td>&pound;109.09</td><td>30.3</td></tr>
+<tr><td>Bristol, City of</td><td>&pound;23.94</td><td>&pound;103.13</td><td>22.5</td></tr>
+<tr><td>Portsmouth</td><td>&pound;24.23</td><td>&pound;96.70</td><td>26.4</td></tr>
+<tr><td>Plymouth</td><td>&pound;24.68</td><td>&pound;95.68</td><td>24.1</td></tr>
+<tr><td>North East Lincolnshire</td><td>&pound;34.43</td><td>&pound;94.76</td><td>30.2</td></tr></tbody></table>
+</section>
+<section>
+<h2>Lowest Allocation Per Deprived Resident</h2>
+<table><thead><tr><th>Authority</th><th>Per resident</th><th>Per deprived resident</th><th>IMD mean</th></tr></thead><tbody><tr><td>North West Leicestershire</td><td>&pound;0.11</td><td>&pound;2.24</td><td>15.3</td></tr>
+<tr><td>High Peak</td><td>&pound;0.31</td><td>&pound;3.36</td><td>17.6</td></tr>
+<tr><td>Maidstone</td><td>&pound;0.35</td><td>&pound;3.61</td><td>18.1</td></tr>
+<tr><td>Southend-on-Sea</td><td>&pound;1.33</td><td>&pound;5.28</td><td>24.0</td></tr>
+<tr><td>South Ribble</td><td>&pound;0.47</td><td>&pound;5.51</td><td>14.1</td></tr>
+<tr><td>Canterbury</td><td>&pound;1.23</td><td>&pound;6.64</td><td>19.2</td></tr>
+<tr><td>Broxtowe</td><td>&pound;0.49</td><td>&pound;6.92</td><td>13.8</td></tr>
+<tr><td>Rother</td><td>&pound;1.05</td><td>&pound;7.60</td><td>22.5</td></tr>
+<tr><td>Hyndburn</td><td>&pound;4.69</td><td>&pound;8.93</td><td>35.4</td></tr>
+<tr><td>Castle Point</td><td>&pound;0.94</td><td>&pound;9.11</td><td>17.6</td></tr></tbody></table>
+</section>
+<section>
+<h2>Model Residual Watchlist</h2>
+<p class='note'>Negative gaps indicate authorities receiving less than the PCA-enhanced model predicts from deprivation need.</p>
+<table><thead><tr><th>Authority</th><th>Outcome</th><th>Funding gap</th><th>IMD mean</th></tr></thead><tbody><tr><td>Lancashire</td><td>allocation_per_deprived_resident</td><td>-&pound;73.48</td><td>23.6</td></tr>
+<tr><td>Thanet</td><td>allocation_per_deprived_resident</td><td>-&pound;55.61</td><td>32.0</td></tr>
+<tr><td>Enfield</td><td>allocation_per_deprived_resident</td><td>-&pound;47.37</td><td>29.9</td></tr>
+<tr><td>Mansfield</td><td>allocation_per_deprived_resident</td><td>-&pound;46.04</td><td>26.9</td></tr>
+<tr><td>Preston</td><td>allocation_per_deprived_resident</td><td>-&pound;43.60</td><td>28.8</td></tr>
+<tr><td>Birmingham</td><td>allocation_per_deprived_resident</td><td>-&pound;42.47</td><td>38.1</td></tr>
+<tr><td>Burnley</td><td>allocation_per_deprived_resident</td><td>-&pound;41.58</td><td>38.7</td></tr>
+<tr><td>Southend-on-Sea</td><td>allocation_per_deprived_resident</td><td>-&pound;41.29</td><td>24.0</td></tr>
+<tr><td>Tendring</td><td>allocation_per_deprived_resident</td><td>-&pound;41.06</td><td>32.1</td></tr>
+<tr><td>Great Yarmouth</td><td>allocation_per_deprived_resident</td><td>-&pound;40.58</td><td>34.2</td></tr></tbody></table>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,568 @@
+la_name,pc3_policy_story,lsoas
+Buckinghamshire,Housing/services-barrier-heavy PC3,147
+Milton Keynes,Housing/services-barrier-heavy PC3,131
+Somerset,Housing/services-barrier-heavy PC3,127
+Dorset,Housing/services-barrier-heavy PC3,110
+Brent,Housing/services-barrier-heavy PC3,105
+Manchester,Housing/services-barrier-heavy PC3,91
+Ealing,Housing/services-barrier-heavy PC3,90
+Cornwall,Housing/services-barrier-heavy PC3,89
+North Yorkshire,Housing/services-barrier-heavy PC3,78
+Leicester,Housing/services-barrier-heavy PC3,74
+West Northamptonshire,Housing/services-barrier-heavy PC3,70
+Wiltshire,Housing/services-barrier-heavy PC3,70
+Central Bedfordshire,Housing/services-barrier-heavy PC3,68
+Newham,Housing/services-barrier-heavy PC3,65
+Birmingham,Housing/services-barrier-heavy PC3,64
+Enfield,Housing/services-barrier-heavy PC3,64
+Shropshire,Housing/services-barrier-heavy PC3,64
+Medway,Housing/services-barrier-heavy PC3,62
+Peterborough,Housing/services-barrier-heavy PC3,62
+Arun,Housing/services-barrier-heavy PC3,58
+East Suffolk,Housing/services-barrier-heavy PC3,58
+Barnet,Housing/services-barrier-heavy PC3,57
+Luton,Housing/services-barrier-heavy PC3,56
+East Riding of Yorkshire,Housing/services-barrier-heavy PC3,54
+Breckland,Housing/services-barrier-heavy PC3,53
+Doncaster,Housing/services-barrier-heavy PC3,53
+County Durham,Housing/services-barrier-heavy PC3,52
+Tendring,Housing/services-barrier-heavy PC3,52
+Slough,Housing/services-barrier-heavy PC3,50
+Swale,Housing/services-barrier-heavy PC3,50
+Hillingdon,Housing/services-barrier-heavy PC3,49
+Maidstone,Housing/services-barrier-heavy PC3,49
+King's Lynn and West Norfolk,Housing/services-barrier-heavy PC3,48
+South Cambridgeshire,Housing/services-barrier-heavy PC3,48
+Bedford,Housing/services-barrier-heavy PC3,47
+Telford and Wrekin,Housing/services-barrier-heavy PC3,47
+West Suffolk,Housing/services-barrier-heavy PC3,47
+Plymouth,Housing/services-barrier-heavy PC3,45
+Swindon,Housing/services-barrier-heavy PC3,45
+Basingstoke and Deane,Housing/services-barrier-heavy PC3,42
+East Devon,Housing/services-barrier-heavy PC3,42
+Canterbury,Housing/services-barrier-heavy PC3,41
+Ashford,Housing/services-barrier-heavy PC3,40
+Basildon,Housing/services-barrier-heavy PC3,40
+Fenland,Housing/services-barrier-heavy PC3,40
+Hounslow,Housing/services-barrier-heavy PC3,40
+Huntingdonshire,Housing/services-barrier-heavy PC3,39
+"Bournemouth, Christchurch and Poole",Housing/services-barrier-heavy PC3,38
+Cheshire West and Chester,Housing/services-barrier-heavy PC3,38
+East Lindsey,Housing/services-barrier-heavy PC3,38
+Harrow,Housing/services-barrier-heavy PC3,38
+Bracknell Forest,Housing/services-barrier-heavy PC3,37
+Thurrock,Housing/services-barrier-heavy PC3,37
+Broadland,Housing/services-barrier-heavy PC3,36
+Haringey,Housing/services-barrier-heavy PC3,36
+North Lincolnshire,Housing/services-barrier-heavy PC3,36
+Wealden,Housing/services-barrier-heavy PC3,36
+Hastings,Housing/services-barrier-heavy PC3,35
+Cherwell,Housing/services-barrier-heavy PC3,34
+Crawley,Housing/services-barrier-heavy PC3,34
+Cumberland,Housing/services-barrier-heavy PC3,34
+Isle of Wight,Housing/services-barrier-heavy PC3,34
+Knowsley,Housing/services-barrier-heavy PC3,34
+South Holland,Housing/services-barrier-heavy PC3,34
+West Lindsey,Housing/services-barrier-heavy PC3,34
+Wolverhampton,Housing/services-barrier-heavy PC3,34
+Dover,Housing/services-barrier-heavy PC3,33
+Sheffield,Housing/services-barrier-heavy PC3,33
+Barking and Dagenham,Housing/services-barrier-heavy PC3,32
+New Forest,Housing/services-barrier-heavy PC3,32
+North Kesteven,Housing/services-barrier-heavy PC3,32
+Vale of White Horse,Housing/services-barrier-heavy PC3,32
+"Kingston upon Hull, City of",Housing/services-barrier-heavy PC3,31
+Northumberland,Housing/services-barrier-heavy PC3,31
+Teignbridge,Housing/services-barrier-heavy PC3,31
+Chichester,Housing/services-barrier-heavy PC3,30
+Havering,Housing/services-barrier-heavy PC3,30
+"Herefordshire, County of",Housing/services-barrier-heavy PC3,30
+North Northamptonshire,Housing/services-barrier-heavy PC3,30
+Reading,Housing/services-barrier-heavy PC3,30
+Tower Hamlets,Housing/services-barrier-heavy PC3,30
+Wakefield,Housing/services-barrier-heavy PC3,30
+Wokingham,Housing/services-barrier-heavy PC3,30
+North Devon,Housing/services-barrier-heavy PC3,29
+Stoke-on-Trent,Housing/services-barrier-heavy PC3,29
+Wychavon,Housing/services-barrier-heavy PC3,29
+Brighton and Hove,Housing/services-barrier-heavy PC3,28
+North Somerset,Housing/services-barrier-heavy PC3,28
+Rother,Housing/services-barrier-heavy PC3,28
+Sevenoaks,Housing/services-barrier-heavy PC3,28
+South Oxfordshire,Housing/services-barrier-heavy PC3,28
+Torbay,Housing/services-barrier-heavy PC3,28
+Folkestone and Hythe,Housing/services-barrier-heavy PC3,27
+Nottingham,Housing/services-barrier-heavy PC3,27
+South Kesteven,Housing/services-barrier-heavy PC3,27
+Thanet,Housing/services-barrier-heavy PC3,27
+Boston,Housing/services-barrier-heavy PC3,26
+Greenwich,Housing/services-barrier-heavy PC3,26
+Mid Devon,Housing/services-barrier-heavy PC3,26
+Great Yarmouth,Housing/services-barrier-heavy PC3,25
+Mid Sussex,Housing/services-barrier-heavy PC3,25
+Sandwell,Housing/services-barrier-heavy PC3,25
+South Norfolk,Housing/services-barrier-heavy PC3,25
+Babergh,Housing/services-barrier-heavy PC3,23
+Horsham,Housing/services-barrier-heavy PC3,23
+Mid Suffolk,Housing/services-barrier-heavy PC3,23
+Salford,Housing/services-barrier-heavy PC3,23
+Torridge,Housing/services-barrier-heavy PC3,23
+West Oxfordshire,Housing/services-barrier-heavy PC3,23
+Worcester,Housing/services-barrier-heavy PC3,23
+"Bristol, City of",Housing/services-barrier-heavy PC3,22
+Croydon,Housing/services-barrier-heavy PC3,22
+Dartford,Housing/services-barrier-heavy PC3,22
+Gosport,Housing/services-barrier-heavy PC3,22
+Havant,Housing/services-barrier-heavy PC3,22
+Newcastle upon Tyne,Housing/services-barrier-heavy PC3,22
+Barnsley,Housing/services-barrier-heavy PC3,21
+Braintree,Housing/services-barrier-heavy PC3,21
+Chelmsford,Housing/services-barrier-heavy PC3,21
+Colchester,Housing/services-barrier-heavy PC3,21
+East Hampshire,Housing/services-barrier-heavy PC3,21
+Hackney,Housing/services-barrier-heavy PC3,21
+Lincoln,Housing/services-barrier-heavy PC3,21
+Norwich,Housing/services-barrier-heavy PC3,21
+South Hams,Housing/services-barrier-heavy PC3,21
+Blackburn with Darwen,Housing/services-barrier-heavy PC3,20
+Ipswich,Housing/services-barrier-heavy PC3,20
+North East Lincolnshire,Housing/services-barrier-heavy PC3,20
+Coventry,Housing/services-barrier-heavy PC3,19
+Harborough,Housing/services-barrier-heavy PC3,19
+Lewes,Housing/services-barrier-heavy PC3,19
+Middlesbrough,Housing/services-barrier-heavy PC3,19
+Newark and Sherwood,Housing/services-barrier-heavy PC3,19
+Oxford,Housing/services-barrier-heavy PC3,19
+Redbridge,Housing/services-barrier-heavy PC3,19
+South Gloucestershire,Housing/services-barrier-heavy PC3,19
+Stroud,Housing/services-barrier-heavy PC3,19
+Test Valley,Housing/services-barrier-heavy PC3,19
+York,Housing/services-barrier-heavy PC3,19
+Bassetlaw,Housing/services-barrier-heavy PC3,18
+East Cambridgeshire,Housing/services-barrier-heavy PC3,18
+East Hertfordshire,Housing/services-barrier-heavy PC3,18
+North Norfolk,Housing/services-barrier-heavy PC3,18
+Tonbridge and Malling,Housing/services-barrier-heavy PC3,18
+Waverley,Housing/services-barrier-heavy PC3,18
+Bath and North East Somerset,Housing/services-barrier-heavy PC3,17
+Eastbourne,Housing/services-barrier-heavy PC3,17
+Rotherham,Housing/services-barrier-heavy PC3,17
+West Berkshire,Housing/services-barrier-heavy PC3,17
+Broxbourne,Housing/services-barrier-heavy PC3,16
+Dacorum,Housing/services-barrier-heavy PC3,16
+Rochdale,Housing/services-barrier-heavy PC3,16
+Rochford,Housing/services-barrier-heavy PC3,16
+Tunbridge Wells,Housing/services-barrier-heavy PC3,16
+Winchester,Housing/services-barrier-heavy PC3,16
+Wyre Forest,Housing/services-barrier-heavy PC3,16
+Cotswold,Housing/services-barrier-heavy PC3,15
+East Staffordshire,Housing/services-barrier-heavy PC3,15
+Gravesham,Housing/services-barrier-heavy PC3,15
+Leeds,Housing/services-barrier-heavy PC3,15
+Maldon,Housing/services-barrier-heavy PC3,15
+Portsmouth,Housing/services-barrier-heavy PC3,15
+Sunderland,Housing/services-barrier-heavy PC3,15
+Castle Point,Housing/services-barrier-heavy PC3,14
+Cheshire East,Housing/services-barrier-heavy PC3,14
+Guildford,Housing/services-barrier-heavy PC3,14
+Liverpool,Housing/services-barrier-heavy PC3,14
+Redditch,Housing/services-barrier-heavy PC3,14
+Southampton,Housing/services-barrier-heavy PC3,14
+Bradford,Housing/services-barrier-heavy PC3,13
+Forest of Dean,Housing/services-barrier-heavy PC3,13
+North Hertfordshire,Housing/services-barrier-heavy PC3,13
+Oldham,Housing/services-barrier-heavy PC3,13
+Rushmoor,Housing/services-barrier-heavy PC3,13
+Tandridge,Housing/services-barrier-heavy PC3,13
+West Lancashire,Housing/services-barrier-heavy PC3,13
+Dudley,Housing/services-barrier-heavy PC3,12
+Hinckley and Bosworth,Housing/services-barrier-heavy PC3,12
+Kirklees,Housing/services-barrier-heavy PC3,12
+Lewisham,Housing/services-barrier-heavy PC3,12
+Lichfield,Housing/services-barrier-heavy PC3,12
+Tameside,Housing/services-barrier-heavy PC3,12
+Westmorland and Furness,Housing/services-barrier-heavy PC3,12
+Brentwood,Housing/services-barrier-heavy PC3,11
+Eastleigh,Housing/services-barrier-heavy PC3,11
+Harlow,Housing/services-barrier-heavy PC3,11
+Hart,Housing/services-barrier-heavy PC3,11
+Stafford,Housing/services-barrier-heavy PC3,11
+Stockton-on-Tees,Housing/services-barrier-heavy PC3,11
+Stratford-on-Avon,Housing/services-barrier-heavy PC3,11
+Tamworth,Housing/services-barrier-heavy PC3,11
+Windsor and Maidenhead,Housing/services-barrier-heavy PC3,11
+Woking,Housing/services-barrier-heavy PC3,11
+Bromley,Housing/services-barrier-heavy PC3,10
+Hertsmere,Housing/services-barrier-heavy PC3,10
+Nuneaton and Bedworth,Housing/services-barrier-heavy PC3,10
+Stevenage,Housing/services-barrier-heavy PC3,10
+Surrey Heath,Housing/services-barrier-heavy PC3,10
+Welwyn Hatfield,Housing/services-barrier-heavy PC3,10
+Wigan,Housing/services-barrier-heavy PC3,10
+Blaby,Housing/services-barrier-heavy PC3,9
+Bolton,Housing/services-barrier-heavy PC3,9
+Mole Valley,Housing/services-barrier-heavy PC3,9
+Newcastle-under-Lyme,Housing/services-barrier-heavy PC3,9
+North East Derbyshire,Housing/services-barrier-heavy PC3,9
+Reigate and Banstead,Housing/services-barrier-heavy PC3,9
+Rushcliffe,Housing/services-barrier-heavy PC3,9
+South Staffordshire,Housing/services-barrier-heavy PC3,9
+Waltham Forest,Housing/services-barrier-heavy PC3,9
+West Devon,Housing/services-barrier-heavy PC3,9
+Darlington,Housing/services-barrier-heavy PC3,8
+Elmbridge,Housing/services-barrier-heavy PC3,8
+Exeter,Housing/services-barrier-heavy PC3,8
+Halton,Housing/services-barrier-heavy PC3,8
+High Peak,Housing/services-barrier-heavy PC3,8
+Malvern Hills,Housing/services-barrier-heavy PC3,8
+Mansfield,Housing/services-barrier-heavy PC3,8
+Melton,Housing/services-barrier-heavy PC3,8
+Redcar and Cleveland,Housing/services-barrier-heavy PC3,8
+Rugby,Housing/services-barrier-heavy PC3,8
+Three Rivers,Housing/services-barrier-heavy PC3,8
+Watford,Housing/services-barrier-heavy PC3,8
+Worthing,Housing/services-barrier-heavy PC3,8
+Bexley,Housing/services-barrier-heavy PC3,7
+Cannock Chase,Housing/services-barrier-heavy PC3,7
+Erewash,Housing/services-barrier-heavy PC3,7
+Fylde,Housing/services-barrier-heavy PC3,7
+Gloucester,Housing/services-barrier-heavy PC3,7
+North Warwickshire,Housing/services-barrier-heavy PC3,7
+Pendle,Housing/services-barrier-heavy PC3,7
+Rutland,Housing/services-barrier-heavy PC3,7
+Southend-on-Sea,Housing/services-barrier-heavy PC3,7
+Tewkesbury,Housing/services-barrier-heavy PC3,7
+Trafford,Housing/services-barrier-heavy PC3,7
+Warrington,Housing/services-barrier-heavy PC3,7
+Epping Forest,Housing/services-barrier-heavy PC3,6
+Gateshead,Housing/services-barrier-heavy PC3,6
+North West Leicestershire,Housing/services-barrier-heavy PC3,6
+Oadby and Wigston,Housing/services-barrier-heavy PC3,6
+Runnymede,Housing/services-barrier-heavy PC3,6
+South Derbyshire,Housing/services-barrier-heavy PC3,6
+St. Helens,Housing/services-barrier-heavy PC3,6
+Uttlesford,Housing/services-barrier-heavy PC3,6
+Wirral,Housing/services-barrier-heavy PC3,6
+Blackpool,Housing/services-barrier-heavy PC3,5
+Chesterfield,Housing/services-barrier-heavy PC3,5
+Fareham,Housing/services-barrier-heavy PC3,5
+Hartlepool,Housing/services-barrier-heavy PC3,5
+Kensington and Chelsea,Housing/services-barrier-heavy PC3,5
+Lancaster,Housing/services-barrier-heavy PC3,5
+Warwick,Housing/services-barrier-heavy PC3,5
+Ashfield,Housing/services-barrier-heavy PC3,4
+Calderdale,Housing/services-barrier-heavy PC3,4
+Cambridge,Housing/services-barrier-heavy PC3,4
+Charnwood,Housing/services-barrier-heavy PC3,4
+Southwark,Housing/services-barrier-heavy PC3,4
+Walsall,Housing/services-barrier-heavy PC3,4
+Bromsgrove,Housing/services-barrier-heavy PC3,3
+Burnley,Housing/services-barrier-heavy PC3,3
+Derby,Housing/services-barrier-heavy PC3,3
+Gedling,Housing/services-barrier-heavy PC3,3
+Islington,Housing/services-barrier-heavy PC3,3
+Merton,Housing/services-barrier-heavy PC3,3
+Preston,Housing/services-barrier-heavy PC3,3
+Ribble Valley,Housing/services-barrier-heavy PC3,3
+Sefton,Housing/services-barrier-heavy PC3,3
+Solihull,Housing/services-barrier-heavy PC3,3
+Sutton,Housing/services-barrier-heavy PC3,3
+Adur,Housing/services-barrier-heavy PC3,2
+Bolsover,Housing/services-barrier-heavy PC3,2
+Derbyshire Dales,Housing/services-barrier-heavy PC3,2
+Epsom and Ewell,Housing/services-barrier-heavy PC3,2
+Hyndburn,Housing/services-barrier-heavy PC3,2
+Lambeth,Housing/services-barrier-heavy PC3,2
+South Ribble,Housing/services-barrier-heavy PC3,2
+Spelthorne,Housing/services-barrier-heavy PC3,2
+St Albans,Housing/services-barrier-heavy PC3,2
+Bury,Housing/services-barrier-heavy PC3,1
+Chorley,Housing/services-barrier-heavy PC3,1
+Hammersmith and Fulham,Housing/services-barrier-heavy PC3,1
+Rossendale,Housing/services-barrier-heavy PC3,1
+South Tyneside,Housing/services-barrier-heavy PC3,1
+Staffordshire Moorlands,Housing/services-barrier-heavy PC3,1
+Stockport,Housing/services-barrier-heavy PC3,1
+Westminster,Housing/services-barrier-heavy PC3,1
+Wyre,Housing/services-barrier-heavy PC3,1
+Leeds,Living-environment-heavy PC3,219
+Birmingham,Living-environment-heavy PC3,183
+Liverpool,Living-environment-heavy PC3,161
+Wandsworth,Living-environment-heavy PC3,150
+Bradford,Living-environment-heavy PC3,134
+"Bristol, City of",Living-environment-heavy PC3,128
+Sheffield,Living-environment-heavy PC3,115
+Wirral,Living-environment-heavy PC3,108
+Richmond upon Thames,Living-environment-heavy PC3,105
+Stockport,Living-environment-heavy PC3,102
+Lambeth,Living-environment-heavy PC3,98
+Camden,Living-environment-heavy PC3,88
+Trafford,Living-environment-heavy PC3,84
+Kensington and Chelsea,Living-environment-heavy PC3,80
+Hammersmith and Fulham,Living-environment-heavy PC3,79
+Kirklees,Living-environment-heavy PC3,79
+Sefton,Living-environment-heavy PC3,79
+Westminster,Living-environment-heavy PC3,77
+Calderdale,Living-environment-heavy PC3,73
+Manchester,Living-environment-heavy PC3,66
+Merton,Living-environment-heavy PC3,66
+North Yorkshire,Living-environment-heavy PC3,66
+Blackpool,Living-environment-heavy PC3,65
+Brighton and Hove,Living-environment-heavy PC3,65
+Kingston upon Thames,Living-environment-heavy PC3,63
+Nottingham,Living-environment-heavy PC3,62
+Southwark,Living-environment-heavy PC3,61
+Hackney,Living-environment-heavy PC3,59
+Lewisham,Living-environment-heavy PC3,59
+Islington,Living-environment-heavy PC3,57
+Newcastle upon Tyne,Living-environment-heavy PC3,55
+North Tyneside,Living-environment-heavy PC3,55
+Portsmouth,Living-environment-heavy PC3,55
+Southampton,Living-environment-heavy PC3,54
+Bury,Living-environment-heavy PC3,53
+Southend-on-Sea,Living-environment-heavy PC3,52
+Cheshire East,Living-environment-heavy PC3,51
+Salford,Living-environment-heavy PC3,50
+Sunderland,Living-environment-heavy PC3,50
+Wigan,Living-environment-heavy PC3,49
+Bolton,Living-environment-heavy PC3,48
+Stoke-on-Trent,Living-environment-heavy PC3,48
+County Durham,Living-environment-heavy PC3,46
+Waltham Forest,Living-environment-heavy PC3,46
+Plymouth,Living-environment-heavy PC3,42
+Wakefield,Living-environment-heavy PC3,42
+Bexley,Living-environment-heavy PC3,41
+Derby,Living-environment-heavy PC3,41
+"Kingston upon Hull, City of",Living-environment-heavy PC3,41
+Oldham,Living-environment-heavy PC3,41
+Coventry,Living-environment-heavy PC3,40
+East Riding of Yorkshire,Living-environment-heavy PC3,38
+Haringey,Living-environment-heavy PC3,38
+Bromley,Living-environment-heavy PC3,37
+Lancaster,Living-environment-heavy PC3,36
+North East Lincolnshire,Living-environment-heavy PC3,36
+South Tyneside,Living-environment-heavy PC3,36
+Tameside,Living-environment-heavy PC3,36
+Cheshire West and Chester,Living-environment-heavy PC3,35
+St. Helens,Living-environment-heavy PC3,35
+Cornwall,Living-environment-heavy PC3,34
+Croydon,Living-environment-heavy PC3,34
+Cumberland,Living-environment-heavy PC3,34
+Westmorland and Furness,Living-environment-heavy PC3,34
+Preston,Living-environment-heavy PC3,33
+"Bournemouth, Christchurch and Poole",Living-environment-heavy PC3,32
+Gateshead,Living-environment-heavy PC3,32
+Gedling,Living-environment-heavy PC3,32
+Sutton,Living-environment-heavy PC3,32
+York,Living-environment-heavy PC3,32
+Doncaster,Living-environment-heavy PC3,31
+Dudley,Living-environment-heavy PC3,31
+Greenwich,Living-environment-heavy PC3,31
+Pendle,Living-environment-heavy PC3,31
+Cheltenham,Living-environment-heavy PC3,30
+Leicester,Living-environment-heavy PC3,30
+Blackburn with Darwen,Living-environment-heavy PC3,29
+Erewash,Living-environment-heavy PC3,29
+Hyndburn,Living-environment-heavy PC3,29
+Northumberland,Living-environment-heavy PC3,29
+Norwich,Living-environment-heavy PC3,29
+Cambridge,Living-environment-heavy PC3,28
+Walsall,Living-environment-heavy PC3,28
+Bath and North East Somerset,Living-environment-heavy PC3,27
+Broxtowe,Living-environment-heavy PC3,27
+Sandwell,Living-environment-heavy PC3,27
+Wiltshire,Living-environment-heavy PC3,27
+Burnley,Living-environment-heavy PC3,26
+North Northamptonshire,Living-environment-heavy PC3,26
+Warwick,Living-environment-heavy PC3,26
+Rochdale,Living-environment-heavy PC3,25
+Warrington,Living-environment-heavy PC3,25
+West Northamptonshire,Living-environment-heavy PC3,25
+Ealing,Living-environment-heavy PC3,24
+St Albans,Living-environment-heavy PC3,24
+Darlington,Living-environment-heavy PC3,23
+Redbridge,Living-environment-heavy PC3,23
+Solihull,Living-environment-heavy PC3,23
+South Ribble,Living-environment-heavy PC3,23
+Barnsley,Living-environment-heavy PC3,22
+Exeter,Living-environment-heavy PC3,22
+Ipswich,Living-environment-heavy PC3,22
+Somerset,Living-environment-heavy PC3,22
+Tower Hamlets,Living-environment-heavy PC3,22
+Wolverhampton,Living-environment-heavy PC3,22
+Amber Valley,Living-environment-heavy PC3,21
+Epping Forest,Living-environment-heavy PC3,21
+Hounslow,Living-environment-heavy PC3,21
+Chesterfield,Living-environment-heavy PC3,19
+East Suffolk,Living-environment-heavy PC3,19
+Elmbridge,Living-environment-heavy PC3,19
+Middlesbrough,Living-environment-heavy PC3,19
+Oxford,Living-environment-heavy PC3,19
+Shropshire,Living-environment-heavy PC3,19
+Medway,Living-environment-heavy PC3,18
+Redcar and Cleveland,Living-environment-heavy PC3,18
+Torbay,Living-environment-heavy PC3,18
+Watford,Living-environment-heavy PC3,18
+Worthing,Living-environment-heavy PC3,18
+Barnet,Living-environment-heavy PC3,17
+Bedford,Living-environment-heavy PC3,17
+Charnwood,Living-environment-heavy PC3,17
+Rotherham,Living-environment-heavy PC3,17
+Wyre,Living-environment-heavy PC3,17
+Ashfield,Living-environment-heavy PC3,16
+Chelmsford,Living-environment-heavy PC3,16
+Hartlepool,Living-environment-heavy PC3,16
+North Somerset,Living-environment-heavy PC3,16
+Nuneaton and Bedworth,Living-environment-heavy PC3,16
+Rushcliffe,Living-environment-heavy PC3,16
+Stockton-on-Tees,Living-environment-heavy PC3,16
+Chorley,Living-environment-heavy PC3,15
+Eastbourne,Living-environment-heavy PC3,15
+Enfield,Living-environment-heavy PC3,15
+Gloucester,Living-environment-heavy PC3,15
+Mansfield,Living-environment-heavy PC3,15
+South Gloucestershire,Living-environment-heavy PC3,15
+High Peak,Living-environment-heavy PC3,14
+Newcastle-under-Lyme,Living-environment-heavy PC3,14
+Colchester,Living-environment-heavy PC3,13
+Great Yarmouth,Living-environment-heavy PC3,13
+North Hertfordshire,Living-environment-heavy PC3,13
+Worcester,Living-environment-heavy PC3,13
+Epsom and Ewell,Living-environment-heavy PC3,12
+Fylde,Living-environment-heavy PC3,12
+"Herefordshire, County of",Living-environment-heavy PC3,12
+Knowsley,Living-environment-heavy PC3,12
+Lincoln,Living-environment-heavy PC3,12
+Reading,Living-environment-heavy PC3,12
+Ribble Valley,Living-environment-heavy PC3,12
+Swindon,Living-environment-heavy PC3,12
+Thanet,Living-environment-heavy PC3,12
+Tunbridge Wells,Living-environment-heavy PC3,12
+Canterbury,Living-environment-heavy PC3,11
+North Lincolnshire,Living-environment-heavy PC3,11
+Rossendale,Living-environment-heavy PC3,11
+Bromsgrove,Living-environment-heavy PC3,10
+Derbyshire Dales,Living-environment-heavy PC3,10
+East Hertfordshire,Living-environment-heavy PC3,10
+Guildford,Living-environment-heavy PC3,10
+Rugby,Living-environment-heavy PC3,10
+South Kesteven,Living-environment-heavy PC3,10
+Staffordshire Moorlands,Living-environment-heavy PC3,10
+West Suffolk,Living-environment-heavy PC3,10
+Wyre Forest,Living-environment-heavy PC3,10
+Halton,Living-environment-heavy PC3,9
+Newark and Sherwood,Living-environment-heavy PC3,9
+Teignbridge,Living-environment-heavy PC3,9
+Tonbridge and Malling,Living-environment-heavy PC3,9
+Winchester,Living-environment-heavy PC3,9
+Bassetlaw,Living-environment-heavy PC3,8
+East Lindsey,Living-environment-heavy PC3,8
+Folkestone and Hythe,Living-environment-heavy PC3,8
+Gravesham,Living-environment-heavy PC3,8
+Huntingdonshire,Living-environment-heavy PC3,8
+King's Lynn and West Norfolk,Living-environment-heavy PC3,8
+Mole Valley,Living-environment-heavy PC3,8
+Newham,Living-environment-heavy PC3,8
+Reigate and Banstead,Living-environment-heavy PC3,8
+Windsor and Maidenhead,Living-environment-heavy PC3,8
+Brentwood,Living-environment-heavy PC3,7
+Cannock Chase,Living-environment-heavy PC3,7
+Central Bedfordshire,Living-environment-heavy PC3,7
+Dorset,Living-environment-heavy PC3,7
+East Staffordshire,Living-environment-heavy PC3,7
+Fareham,Living-environment-heavy PC3,7
+Hertsmere,Living-environment-heavy PC3,7
+Malvern Hills,Living-environment-heavy PC3,7
+Runnymede,Living-environment-heavy PC3,7
+Stafford,Living-environment-heavy PC3,7
+Waverley,Living-environment-heavy PC3,7
+Cotswold,Living-environment-heavy PC3,6
+Dacorum,Living-environment-heavy PC3,6
+Dartford,Living-environment-heavy PC3,6
+Hinckley and Bosworth,Living-environment-heavy PC3,6
+Isle of Wight,Living-environment-heavy PC3,6
+South Oxfordshire,Living-environment-heavy PC3,6
+Stratford-on-Avon,Living-environment-heavy PC3,6
+Stroud,Living-environment-heavy PC3,6
+Adur,Living-environment-heavy PC3,5
+Brent,Living-environment-heavy PC3,5
+Chichester,Living-environment-heavy PC3,5
+City of London,Living-environment-heavy PC3,5
+Dover,Living-environment-heavy PC3,5
+Maidstone,Living-environment-heavy PC3,5
+North Devon,Living-environment-heavy PC3,5
+North Warwickshire,Living-environment-heavy PC3,5
+Swale,Living-environment-heavy PC3,5
+Tamworth,Living-environment-heavy PC3,5
+Thurrock,Living-environment-heavy PC3,5
+West Lancashire,Living-environment-heavy PC3,5
+Buckinghamshire,Living-environment-heavy PC3,4
+East Devon,Living-environment-heavy PC3,4
+Harborough,Living-environment-heavy PC3,4
+Harrow,Living-environment-heavy PC3,4
+Havering,Living-environment-heavy PC3,4
+Lewes,Living-environment-heavy PC3,4
+Melton,Living-environment-heavy PC3,4
+New Forest,Living-environment-heavy PC3,4
+North Norfolk,Living-environment-heavy PC3,4
+Oadby and Wigston,Living-environment-heavy PC3,4
+South Derbyshire,Living-environment-heavy PC3,4
+Surrey Heath,Living-environment-heavy PC3,4
+Basingstoke and Deane,Living-environment-heavy PC3,3
+Blaby,Living-environment-heavy PC3,3
+East Hampshire,Living-environment-heavy PC3,3
+Forest of Dean,Living-environment-heavy PC3,3
+Mid Devon,Living-environment-heavy PC3,3
+Mid Sussex,Living-environment-heavy PC3,3
+Peterborough,Living-environment-heavy PC3,3
+Redditch,Living-environment-heavy PC3,3
+Rochford,Living-environment-heavy PC3,3
+Rother,Living-environment-heavy PC3,3
+South Hams,Living-environment-heavy PC3,3
+Tewkesbury,Living-environment-heavy PC3,3
+Three Rivers,Living-environment-heavy PC3,3
+West Lindsey,Living-environment-heavy PC3,3
+West Oxfordshire,Living-environment-heavy PC3,3
+Wychavon,Living-environment-heavy PC3,3
+Ashford,Living-environment-heavy PC3,2
+Bolsover,Living-environment-heavy PC3,2
+Boston,Living-environment-heavy PC3,2
+Braintree,Living-environment-heavy PC3,2
+East Cambridgeshire,Living-environment-heavy PC3,2
+Havant,Living-environment-heavy PC3,2
+Lichfield,Living-environment-heavy PC3,2
+Maldon,Living-environment-heavy PC3,2
+North East Derbyshire,Living-environment-heavy PC3,2
+North West Leicestershire,Living-environment-heavy PC3,2
+Rushmoor,Living-environment-heavy PC3,2
+South Holland,Living-environment-heavy PC3,2
+South Norfolk,Living-environment-heavy PC3,2
+Spelthorne,Living-environment-heavy PC3,2
+Tandridge,Living-environment-heavy PC3,2
+Uttlesford,Living-environment-heavy PC3,2
+Welwyn Hatfield,Living-environment-heavy PC3,2
+West Devon,Living-environment-heavy PC3,2
+Woking,Living-environment-heavy PC3,2
+Wokingham,Living-environment-heavy PC3,2
+Babergh,Living-environment-heavy PC3,1
+Breckland,Living-environment-heavy PC3,1
+Broxbourne,Living-environment-heavy PC3,1
+Cherwell,Living-environment-heavy PC3,1
+Eastleigh,Living-environment-heavy PC3,1
+Fenland,Living-environment-heavy PC3,1
+Hart,Living-environment-heavy PC3,1
+Hastings,Living-environment-heavy PC3,1
+Horsham,Living-environment-heavy PC3,1
+Isles of Scilly,Living-environment-heavy PC3,1
+Mid Suffolk,Living-environment-heavy PC3,1
+North Kesteven,Living-environment-heavy PC3,1
+Rutland,Living-environment-heavy PC3,1
+Sevenoaks,Living-environment-heavy PC3,1
+South Cambridgeshire,Living-environment-heavy PC3,1
+Stevenage,Living-environment-heavy PC3,1
+Telford and Wrekin,Living-environment-heavy PC3,1
+Tendring,Living-environment-heavy PC3,1
+Test Valley,Living-environment-heavy PC3,1
+Torridge,Living-environment-heavy PC3,1
+Vale of White Horse,Living-environment-heavy PC3,1
+West Berkshire,Living-environment-heavy PC3,1

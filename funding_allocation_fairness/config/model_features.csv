@@ -1,0 +1,24 @@
+feature,feature_group,description
+population_total,scale,Total local authority population from aggregated LSOA denominators.
+deprived_resident_count,fairness_denominator,Residents living in LSOAs in IMD deciles 1-2.
+deprived_lsoa_count,fairness_denominator,Number of LSOAs in IMD deciles 1-2.
+lsoa_count,scale,Number of LSOAs in the local authority.
+imd_score_mean,headline_need,Population-weighted mean IMD score.
+imd_decile_1_share,headline_need,Share of LSOAs in the most deprived IMD decile.
+imd_decile_1_2_share,headline_need,Share of LSOAs in the two most deprived IMD deciles.
+income_score_mean,domain_need,Population-weighted mean income score.
+employment_score_mean,domain_need,Population-weighted mean employment score.
+education_score_mean,domain_need,Population-weighted mean education skills and training score.
+health_score_mean,domain_need,Population-weighted mean health deprivation and disability score.
+crime_score_mean,domain_need,Population-weighted mean crime score.
+barriers_score_mean,domain_need,Population-weighted mean barriers to housing and services score.
+living_environment_score_mean,domain_need,Population-weighted mean living environment score.
+income_health_hotspot_share,interaction_need,Share of LSOAs in worst national quintile for both income and health.
+pc1_mean,pca_need,Population-weighted mean PC1 from PCA analysis.
+pc2_mean,pca_need,Population-weighted mean PC2 from PCA analysis.
+pc3_mean,pca_need,Population-weighted mean PC3 from PCA analysis.
+pc2_top_quintile_share,pca_need,Share of LSOAs in highest PC2 quintile nationally.
+pc3_top_quintile_share,pca_need,Share of LSOAs in highest PC3 quintile nationally.
+youth_claimant_rate_18_24,social_mobility,Claimant Count proxy for youth labour-market disconnection.
+neet_rate_16_17,social_mobility,Share of 16-17 year olds not in education employment or training.
+public_transport_access_minutes,social_mobility,Average public transport or walking access time to employment further education or key services.

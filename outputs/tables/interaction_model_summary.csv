@@ -1,0 +1,2 @@
+r.squared,adj.r.squared,sigma,statistic,p.value,df,logLik,AIC,BIC,deviance,df.residual,nobs
+0.99592,0.99592,1.00258,1029015.09565,0,8,-47978.59013,95977.18026,96061.4491,33920.04205,33746,33755
